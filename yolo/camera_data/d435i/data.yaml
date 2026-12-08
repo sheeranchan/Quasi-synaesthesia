@@ -1,0 +1,10 @@
+train: images/train
+val: images/val
+nc: 4
+names:
+  0: beige_cube
+  1: metal_block
+  2: nude_cracker
+  3: plastic_cup
+  #4: rice_cracker
+  #5: measure_tape

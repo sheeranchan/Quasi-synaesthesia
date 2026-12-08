@@ -1,0 +1,9 @@
+{
+  "config_sha256": "97cfba7aaf884eb405ed5fc93217820aff0a705a50aaa44cef1bfb65fa61f2d2",
+  "cube_top_base_xy_m": [
+    0.006756543760443212,
+    -0.5216290002951653
+  ],
+  "cube_midpoint_z_m": 0.18382515597630344,
+  "cube_tcp_z_m": 0.17151577715260408
+}

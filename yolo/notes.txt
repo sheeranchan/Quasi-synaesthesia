@@ -1,0 +1,17 @@
+cd ~/quasi-synnaethesia/yolo
+python3 train_yolo.py \
+  --task detect \
+  --data camera_data/d435i/data.yaml \
+  --model runs/d435i_detect/weights/best.pt \
+  --degrees 0 --epochs 35 --imgsz 320 --batch 8 \
+  --name d435i_detect_v2
+  
+  
+  
+python3 train_yolo.py \
+  --task obb --data camera_data/d455/data.yaml \
+  --model runs/detetion/weights/best.pt \
+  --degrees 45 --epochs 35 --imgsz 320 --batch 8 --name d455_obb
+  
+  
+  python3 ~/quasi-synnaethesia/grasp_trial.py --class-name plastic_cup   --execute --jaw-marker-ids 0 1
