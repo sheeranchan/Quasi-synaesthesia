@@ -6,7 +6,7 @@ from contextlib import ExitStack
 from pathlib import Path
 import time
 
-WEIGHTS = Path.home() / "quasi-synnaethesia/yolo/runs/detetion/weights/best.pt"
+WEIGHTS = Path.home() / "quasi-synaesthesia/yolo/runs/detetion/weights/best.pt"
 SIDE_WEIGHTS = WEIGHTS.parents[2] / "d435i_detect/weights/best.pt"
 WINDOW = "RealSense YOLO"
 

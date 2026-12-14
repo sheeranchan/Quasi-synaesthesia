@@ -1,7 +1,7 @@
 task: detect
 mode: train
 model: runs/d435i_detect/weights/best.pt
-data: /home/schen/quasi-synnaethesia/yolo/camera_data/d435i/data.yaml
+data: /home/schen/quasi-synaesthesia/yolo/camera_data/d435i/data.yaml
 epochs: 35
 time: null
 patience: 30
@@ -12,7 +12,7 @@ save_period: -1
 cache: false
 device: ''
 workers: 4
-project: /home/schen/quasi-synnaethesia/yolo/runs
+project: /home/schen/quasi-synaesthesia/yolo/runs
 name: d435i_detect_v2
 exist_ok: false
 pretrained: true
@@ -111,4 +111,4 @@ auto_augment: randaugment
 erasing: 0.4
 cfg: null
 tracker: tracktrack.yaml
-save_dir: /home/schen/quasi-synnaethesia/yolo/runs/d435i_detect_v2
+save_dir: /home/schen/quasi-synaesthesia/yolo/runs/d435i_detect_v2

@@ -1,9 +1,9 @@
 {
-  "config_sha256": "97cfba7aaf884eb405ed5fc93217820aff0a705a50aaa44cef1bfb65fa61f2d2",
+  "config_sha256": "709a6c49bc11b2f80d1f6dc125c449728e4d4acb767f4dbe7720a190cdca95d5",
   "cube_top_base_xy_m": [
-    0.006756543760443212,
-    -0.5216290002951653
+    0.0024029527778790527,
+    -0.5271427143021152
   ],
-  "cube_midpoint_z_m": 0.18382515597630344,
+  "cube_midpoint_z_m": 0.18560831529097654,
   "cube_tcp_z_m": 0.17151577715260408
 }

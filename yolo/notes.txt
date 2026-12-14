@@ -1,4 +1,4 @@
-cd ~/quasi-synnaethesia/yolo
+cd ~/quasi-synaesthesia/yolo
 python3 train_yolo.py \
   --task detect \
   --data camera_data/d435i/data.yaml \

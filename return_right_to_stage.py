@@ -57,10 +57,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=CONFIG)
     parser.add_argument("--execute", action="store_true", help="Move after confirming the route is clear")
-    parser.add_argument("--speed", type=float, default=.075,
-                        help="Linear return speed in m/s (default: 0.075)")
-    parser.add_argument("--acceleration", type=float, default=.25,
-                        help="Linear acceleration in m/s² (default: 0.25)")
+    parser.add_argument("--speed", type=float, default=.20,
+                        help="Linear return speed in m/s (default: %(default)s)")
+    parser.add_argument("--acceleration", type=float, default=.50,
+                        help="Linear acceleration in m/s² (default: %(default)s)")
     args = parser.parse_args()
     if (not np.isfinite([args.speed, args.acceleration]).all()
             or min(args.speed, args.acceleration) <= 0):
